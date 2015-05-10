@@ -1,0 +1,23 @@
+This tutorial was created by The Tampa Bay Python Meetup Group for our May 2015 meeting`1`_
+
+.. _1: http://www.meetup.com/python-178/events/222129709/
+
+This tutorial was created by The Tampa Bay Python Meetup Group for our `May 2015 meeting <http://www.meetup.com/python-178/events/222129709/>`_
+
+Want to learn about `my favorite programming language`_?
+
+.. _my favorite programming language: http://www.python.org
+
+`my favourite 
+programming language`__.
+.. _Python: http://www.python.org/
+
+__ Python_
+
+.. _1: http://www.meetup.com/python-178/events/222129709/
+
+`my favourite 
+programming language`__.
+.. _Python: http://www.python.org/
+
+__ Python_
