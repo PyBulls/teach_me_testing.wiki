@@ -2,5 +2,6 @@
    - http://www.dabeaz.com/coroutines/
  - Pandas
  - Python for Geospatial
+
    - fiona
    - shapely
